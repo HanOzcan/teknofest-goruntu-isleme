@@ -3,4 +3,5 @@ __pycache__/
 datasets/
 runs/
 *.pt
+!models/*.pt
 *.zip
